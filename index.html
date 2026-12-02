@@ -52,12 +52,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/WebBuild0.1.loader.js";
+      var loaderUrl = buildUrl + "/WebBuild.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/WebBuild0.1.data.unityweb",
-        frameworkUrl: buildUrl + "/WebBuild0.1.framework.js.unityweb",
-        codeUrl: buildUrl + "/WebBuild0.1.wasm.unityweb",
+        dataUrl: buildUrl + "/WebBuild.data.unityweb",
+        frameworkUrl: buildUrl + "/WebBuild.framework.js.unityweb",
+        codeUrl: buildUrl + "/WebBuild.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "wolfcanine",
         productName: "Coin Toss Game",
@@ -108,7 +108,7 @@
         canvas.style.height = "720px";
       }
 
-      canvas.style.background = "url('" + buildUrl + "/WebBuild0.1.jpg') center / cover";
+      canvas.style.background = "url('" + buildUrl + "/WebBuild.jpg') center / cover";
       document.querySelector("#unity-loading-bar").style.display = "block";
 
       var script = document.createElement("script");
